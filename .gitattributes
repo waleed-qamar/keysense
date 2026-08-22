@@ -1,0 +1,28 @@
+# Normalise line endings.
+#
+# Without this, a contributor on macOS or Linux gets whole-file diffs on every
+# file a Windows user touched, and review becomes impossible.
+* text=auto eol=lf
+
+# Windows-native files that genuinely want CRLF
+*.bat        text eol=crlf
+*.cmd        text eol=crlf
+*.ps1        text eol=crlf
+*.iss        text eol=crlf
+*.rc         text eol=crlf
+*.sln        text eol=crlf
+*.vcxproj    text eol=crlf
+
+# Binary — never diff or convert
+*.png        binary
+*.jpg        binary
+*.ico        binary
+*.ttf        binary
+*.otf        binary
+*.exe        binary
+*.dll        binary
+*.db         binary
+
+# Generated: collapse in diffs and exclude from language stats
+lib/data/database.g.dart   linguist-generated=true
+pubspec.lock               linguist-generated=true -diff
