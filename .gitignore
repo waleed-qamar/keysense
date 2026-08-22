@@ -110,10 +110,10 @@ android/app/release
 # ─────────────────────────────────────────────────────────────────────────────
 # Website (Node)
 #
-# The landing page lives on the `website` branch, not on master.
+# This is the `website` branch, so site/ IS tracked here. On master it is
+# ignored — each branch carries its own .gitignore, which is what keeps the
+# two apart without any tooling.
 # ─────────────────────────────────────────────────────────────────────────────
-
-/site/
 
 node_modules/
 dist/
